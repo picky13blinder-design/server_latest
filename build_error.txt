@@ -1,0 +1,355 @@
+
+> cricketback@1.0.0 build
+> swc src -d dist --source-maps --copy-files && tsc-alias
+
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+Fallback bindings does not support filesystem access.
+copied 48 files with swc (59.72ms)
+Failed to compile 173 files with swc.
+Error: Failed to compile:
+src/app.ts
+src/server.ts
+src/config/database.optimization.ts
+src/config/index.ts
+src/databases/index.ts
+src/databases/optimizedIndex.ts
+src/exceptions/HttpException.ts
+src/dtos/admin.dto.ts
+src/dtos/announcement.dto.ts
+src/dtos/bet.dto.ts
+src/dtos/enquiry.dto.ts
+src/dtos/market.dto.ts
+src/dtos/match.dto.ts
+src/dtos/matchBet.dto.ts
+src/dtos/notice.dto.ts
+src/dtos/notification.dto.ts
+src/dtos/setting.dto.ts
+src/dtos/settlement.dto.ts
+src/dtos/slider.dto.ts
+src/dtos/transaction.dto.ts
+src/dtos/users.dto.ts
+src/dtos/walletHistory.dto.ts
+src/controllers/index.controller.ts
+src/functions/converResponts.ts
+src/interfaces/admin.interface.ts
+src/interfaces/announcement.interface.ts
+src/interfaces/auth.interface.ts
+src/interfaces/bet.interface.ts
+src/interfaces/enquiry.interface.ts
+src/interfaces/exposure.interface.ts
+src/interfaces/fancyOdds.interface.ts
+src/interfaces/market.interface.ts
+src/interfaces/match.inderface.ts
+src/interfaces/matchBet.interface.ts
+src/interfaces/matchTransaction.interface.ts
+src/interfaces/notice.interface.ts
+src/interfaces/notification.interface.ts
+src/interfaces/result.interface.ts
+src/interfaces/routes.interface.ts
+src/interfaces/setting.interface.ts
+src/interfaces/settlement.interface.ts
+src/interfaces/slider.interface.ts
+src/interfaces/transaction.interface.ts
+src/interfaces/users.interface.ts
+src/interfaces/walletHistory.interface.ts
+src/middleware/performance.middleware.ts
+src/middlewares/admin.middleware.ts
+src/middlewares/agent.middleware.ts
+src/middlewares/auth.middleware.ts
+src/middlewares/check.middleware.ts
+src/middlewares/encryption.middleware.ts
+src/middlewares/error.middleware.ts
+src/middlewares/socketAuth.middleware.ts
+src/middlewares/validation.middleware.ts
+src/models/admin.model.ts
+src/models/announcement.model.ts
+src/models/bet.model.ts
+src/models/enquiry.model.ts
+src/models/exposure.model.ts
+src/models/fancyodds.model.ts
+src/models/market.model.ts
+src/models/match.model.ts
+src/models/matchBet.model.ts
+src/models/matchTransaction.model.ts
+src/models/notice.model.ts
+src/models/notification.model.ts
+src/models/result.model.ts
+src/models/resultcheck.model.ts
+src/models/setting.model.ts
+src/models/settlement.model.ts
+src/models/slider.model.ts
+src/models/transaction.model.ts
+src/models/user.model.ts
+src/models/walletHistory.model.ts
+src/routes/index.routes.ts
+src/routes/monitoring.routes.ts
+src/scripts/createUltraFastIndexes.ts
+src/scripts/remove_false_matches.ts
+src/scripts/remove_match_dups.ts
+src/scripts/runUltraFastOptimization.ts
+src/services/admin.service.ts
+src/services/announcement.service.ts
+src/services/auth.service.ts
+src/services/autoDeclare.service.ts
+src/services/bet.service.ts
+src/services/database.service.ts
+src/services/enquiry.service.ts
+src/services/fancyodds.service.ts
+src/services/hierarchy.service.ts
+src/services/market.service.ts
+src/services/match.service.ts
+src/services/matchBet.service.ts
+src/services/matchCache.service.ts
+src/services/monitoring.service.ts
+src/services/notice.service.ts
+src/services/notification.service.ts
+src/services/optimizedMatch.service.ts
+src/services/redis.client.ts
+src/services/setting.service.ts
+src/services/settlement.service.ts
+src/services/slider.service.ts
+src/services/socket.service.ts
+src/services/terminalSocketClient.ts
+src/services/transaction.service.ts
+src/services/ultraFast.match.service.ts
+src/services/user.service.ts
+src/services/walletHistory.service.ts
+src/store/quiz.ts
+src/tests/setup.ts
+src/types/socket.io.d.ts
+src/utils/autoDeclareWorkerManager.ts
+src/utils/cronWorkerManager.ts
+src/utils/hierarchy.ts
+src/utils/logger.ts
+src/utils/migrationHelper.ts
+src/utils/optimizedCronWorkerManager.ts
+src/utils/securityUtils.ts
+src/utils/util.ts
+src/utils/validateEnv.ts
+src/workers/autoDeclareWorker.ts
+src/workers/cronWorker.ts
+src/workers/matchWorkerService.ts
+src/workers/optimizedCronWorker.ts
+src/workers/testWorker.ts
+src/controllers/admin/index.ts
+src/controllers/announcement/index.ts
+src/controllers/auth/index.ts
+src/controllers/autoDeclare/index.ts
+src/controllers/bet/index.ts
+src/controllers/enquiry/index.ts
+src/controllers/market/index.ts
+src/controllers/match/index.ts
+src/controllers/matchBet/index.ts
+src/controllers/misc/index.ts
+src/controllers/notice/index.ts
+src/controllers/notification/index.ts
+src/controllers/public/index.ts
+src/controllers/setting/index.ts
+src/controllers/settlement/index.ts
+src/controllers/slider/index.ts
+src/controllers/transaction/index.ts
+src/controllers/user/index.ts
+src/controllers/walletHistory/index.ts
+src/routes/admin/agent.index.ts
+src/routes/admin/index.ts
+src/routes/announcement/index.ts
+src/routes/auth/index.ts
+src/routes/autoDeclare/index.ts
+src/routes/bet/admin.index.ts
+src/routes/bet/agent.index.ts
+src/routes/bet/app.index.ts
+src/routes/enquiry/enquiry.ts
+src/routes/market/admin.index.ts
+src/routes/market/agent.index.ts
+src/routes/market/app.index.ts
+src/routes/match/index.ts
+src/routes/matchBet/index.ts
+src/routes/misc/index.ts
+src/routes/notice/admin.index.ts
+src/routes/notice/app.index.ts
+src/routes/notification/admin.index.ts
+src/routes/notification/app.index.ts
+src/routes/public/public.ts
+src/routes/setting/admin.setting.ts
+src/routes/settlement/index.ts
+src/routes/slider/admin.slider.ts
+src/routes/slider/app.slider.ts
+src/routes/transaction/admin.transaction.ts
+src/routes/transaction/agent.transaction.ts
+src/routes/transaction/app.transaction.ts
+src/routes/user/admin.index.ts
+src/routes/user/agent.index.ts
+src/routes/user/app.index.ts
+    at initialCompilation (/app/node_modules/@swc/cli/lib/swc/dir.js:163:19)
+    at async dir (/app/node_modules/@swc/cli/lib/swc/dir.js:228:5)

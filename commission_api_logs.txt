@@ -1,0 +1,20 @@
+
+[2026-05-11T17:04:56.032Z] [getMatchCommissionReport:start]
+Params: {"gameId":"summary","userId":"696d02042e6d52dce1a616c5"}
+Body: {"admin":{"_id":"69636b17dc322a9879154bd0","user_name":"AGT001","name":"arsho","app_access":false,"web_access":false,"password":";<=>?","status":true,"transfer":false,"tag_access":false,"branch_name":"-","bank_name":"-","account_holder_name":"-","account_no":"-","ifsc_code":"-","upi_id":"-","upi_number":"-","tag_list":[],"market_list":[],"type":"agent","parent_id":"69636a93dc322a9879154bb7","share":0,"match_commission":0,"session_commission":0,"casino_commission":0,"wallet":25000,"exposure":0,"bm_lock":[],"bm_lock_status":false,"fancy_lock":[],"fancy_lock_status":false,"createdAt":"2026-01-11T09:19:19.761Z","updatedAt":"2026-05-06T15:31:33.692Z","__v":2}}
+Response: Error: undefined
+--------------------------------------------------
+[2026-05-11T17:04:56.040Z] >>> START: getMatchCommissionReport for matchIdOrGameId=summary, userId=696d02042e6d52dce1a616c5
+[2026-05-11T17:04:56.042Z] matchIdOrGameId is NOT an ObjectId, searching by gameId=summary...
+[2026-05-11T17:04:56.073Z] Match NOT found by gameId.
+[2026-05-11T17:04:56.074Z] Converted userId to ObjectId: 696d02042e6d52dce1a616c5
+[2026-05-11T17:04:56.074Z] Searching for entity in User collection by _id...
+[2026-05-11T17:04:56.104Z] Entity NOT found in User collection. Searching in Admin collection by _id...
+[2026-05-11T17:04:56.131Z] Found entity in Admin collection: AGT004 (Type: agent)
+[2026-05-11T17:04:56.131Z] Parent ID resolved to: 696d01d42e6d52dce1a6166b
+[2026-05-11T17:04:56.131Z] Fetching parent data...
+[2026-05-11T17:04:56.157Z] Found parent: SUA004
+[2026-05-11T17:04:56.157Z] Entity is an Agent. Fetching downline user IDs...
+[2026-05-11T17:04:56.294Z] Found 37 downline users.
+[2026-05-11T17:04:56.294Z] Fetching bets for gameId=summary and 37 users...
+[2026-05-11T17:04:56.337Z] Found 0 eligible bets.
